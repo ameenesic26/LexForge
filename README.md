@@ -1,3 +1,4 @@
+<img width="1362" height="644" alt="Screenshot 2026-12-04 130729" src="https://github.com/user-attachments/assets/b0d727c3-d4a4-4422-af51-6b795de58d1b" />
 # LexForge: Cross-Jurisdictional Regulatory Conflict Resolver
 
 A prototype built for **PromptWars** that helps spot conflicts between regulations from different jurisdictions, explains them, suggests technical workarounds, and re-checks the results when a regulation is amended.
